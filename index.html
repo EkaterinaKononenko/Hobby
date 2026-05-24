@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Моє улюблене хобі</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f9f4;
+        margin: 0;
+        padding: 0;
+      }
+
+      header {
+        background-color: #2e8b57;
+        color: white;
+        text-align: center;
+        padding: 25px;
+      }
+
+      main {
+        padding: 20px;
+        text-align: center;
+      }
+
+      section {
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        color: #2e8b57;
+      }
+
+      .gallery {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 20px;
+      }
+
+      .gallery img {
+        width: 250px;
+        height: 180px;
+        object-fit: cover;
+
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      }
+
+      footer {
+        text-align: center;
+        padding: 15px;
+        background-color: #2e8b57;
+        color: white;
+        margin-top: 20px;
+      }
+
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .gallery {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .gallery img {
+          width: 90%;
+          height: auto;
+        }
+
+        section {
+          padding: 15px;
+        }
+
+        h1 {
+          font-size: 28px;
+        }
+
+        h2 {
+          font-size: 22px;
+        }
+
+        p {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Моє улюблене хобі</h1>
+      <img src="images/molecula.png" alt="хімія" width="300" />
+    </header>
+
+    <main>
+      <section>
+        <h2>Органічна хімія</h2>
+
+        <p>
+          Моє улюблене хобі — органічна хімія. Мені подобається вивчати будову
+          органічних речовин, хімічні реакції та властивості різних сполук.
+        </p>
+
+        <p>
+          Органічна хімія допомагає зрозуміти, як створюються ліки, пластмаси,
+          барвники та інші важливі речовини.
+        </p>
+
+        <p>
+          Особливо мені цікаво досліджувати молекули вуглецю та проводити прості
+          хімічні експерименти.
+        </p>
+      </section>
+      <section>
+        <h2>Органічна хімія важлива в усіх галузях</h2>
+
+        <p>
+          Органічна хімія використовується в медицині, промисловості, косметиці
+          та побуті.
+        </p>
+
+        <div class="gallery">
+          <img src="images/medicine.png" alt="Медицина" />
+          <img src="images/laboratory.png" alt="Лабораторія" />
+          <img src="images/cosmetics.png" alt="Косметика" />
+          <img src="images/home.png" alt="Побут" />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <img src="images/princess.png" alt="Принцеса" height="200" />
+      <p>&copy; Кононенко Яна, 10-А клас</p>
+    </footer>
+  </body>
+</html>
